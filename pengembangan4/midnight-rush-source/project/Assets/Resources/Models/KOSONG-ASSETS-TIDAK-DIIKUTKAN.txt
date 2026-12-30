@@ -1,0 +1,2 @@
+Folder ini sengaja dikosongkan di source tanpa assets.
+Isi aslinya (GLB/tekstur/UI) ada di project utama ~/workspace/midnight-rush/project/Assets/Resources/Models
