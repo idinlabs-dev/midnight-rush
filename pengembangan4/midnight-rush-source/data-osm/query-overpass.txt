@@ -1,0 +1,11 @@
+[out:json][timeout:120];
+(
+  way["highway"~"^(motorway|trunk|primary|secondary|tertiary)$"]["name"](-6.60,107.36,-6.34,107.54);
+  node["place"~"^(city|town|village|suburb)$"]["name"](-6.60,107.36,-6.34,107.54);
+  node["amenity"~"^(fuel|hospital|school|university|place_of_worship|marketplace|bus_station)$"]["name"](-6.60,107.36,-6.34,107.54);
+  node["railway"="station"]["name"](-6.60,107.36,-6.34,107.54);
+  node["tourism"~"^(attraction|museum|hotel)$"]["name"](-6.60,107.36,-6.34,107.54);
+  node["shop"~"^(mall|supermarket|department_store)$"]["name"](-6.60,107.36,-6.34,107.54);
+  way["amenity"~"^(hospital|school|university|place_of_worship|marketplace)$"]["name"](-6.60,107.36,-6.34,107.54);
+);
+out geom;

@@ -1,0 +1,600 @@
+{
+"panjang_rute_asli_m": 19111,
+"skala": 0.3,
+"panjang_balap_m": 5661,
+"radius_min_m": 57,
+"instance": 5683,
+"poi_katalog": 267,
+"poi_terpasang": 98,
+"poi_tidak_dipasang": 169,
+"poi": [
+{
+"nama": "Pasar Cikampek",
+"jenis": "marketplace",
+"meter_dari_start": 69,
+"jarak_dari_tengah_jalan": 27
+},
+{
+"nama": "Pasar Cikampek",
+"jenis": "marketplace",
+"meter_dari_start": 141,
+"jarak_dari_tengah_jalan": 11
+},
+{
+"nama": "Pasar Induk Modern Cikopo-Purwakarta",
+"jenis": "marketplace",
+"meter_dari_start": 1350,
+"jarak_dari_tengah_jalan": 111
+},
+{
+"nama": "Pasar Senen",
+"jenis": "marketplace",
+"meter_dari_start": 5294,
+"jarak_dari_tengah_jalan": 203
+},
+{
+"nama": "Cibungur",
+"jenis": "station",
+"meter_dari_start": 2379,
+"jarak_dari_tengah_jalan": 32
+},
+{
+"nama": "Cikampek",
+"jenis": "station",
+"meter_dari_start": -22,
+"jarak_dari_tengah_jalan": 45
+},
+{
+"nama": "Purwakarta",
+"jenis": "station",
+"meter_dari_start": 5640,
+"jarak_dari_tengah_jalan": 91
+},
+{
+"nama": "POM mini",
+"jenis": "fuel",
+"meter_dari_start": 135,
+"jarak_dari_tengah_jalan": 51
+},
+{
+"nama": "Pertamina",
+"jenis": "fuel",
+"meter_dari_start": 5911,
+"jarak_dari_tengah_jalan": 356
+},
+{
+"nama": "Pertamina",
+"jenis": "fuel",
+"meter_dari_start": 5023,
+"jarak_dari_tengah_jalan": 11
+},
+{
+"nama": "Pertamina",
+"jenis": "fuel",
+"meter_dari_start": 4860,
+"jarak_dari_tengah_jalan": 11
+},
+{
+"nama": "Pertamina",
+"jenis": "fuel",
+"meter_dari_start": 4922,
+"jarak_dari_tengah_jalan": 366
+},
+{
+"nama": "Pom mini",
+"jenis": "fuel",
+"meter_dari_start": 101,
+"jarak_dari_tengah_jalan": 37
+},
+{
+"nama": "Klinik Utama Shanaya Purwakarta",
+"jenis": "hospital",
+"meter_dari_start": 5007,
+"jarak_dari_tengah_jalan": 300
+},
+{
+"nama": "RS Abdul Radjak Purwakarta",
+"jenis": "hospital",
+"meter_dari_start": 3508,
+"jarak_dari_tengah_jalan": 23
+},
+{
+"nama": "RS Karina Medika Purwakarta",
+"jenis": "hospital",
+"meter_dari_start": 4998,
+"jarak_dari_tengah_jalan": 208
+},
+{
+"nama": "RSIA ASRI",
+"jenis": "hospital",
+"meter_dari_start": 4250,
+"jarak_dari_tengah_jalan": 20
+},
+{
+"nama": "RSUD Bayu Asih Purwakarta",
+"jenis": "hospital",
+"meter_dari_start": 5169,
+"jarak_dari_tengah_jalan": 34
+},
+{
+"nama": "RSUD Bayu Asih Purwakarta",
+"jenis": "hospital",
+"meter_dari_start": 5156,
+"jarak_dari_tengah_jalan": 34
+},
+{
+"nama": "Siloam Hospitals Purwakarta",
+"jenis": "hospital",
+"meter_dari_start": 3101,
+"jarak_dari_tengah_jalan": 26
+},
+{
+"nama": "UPTD Puskesmas Maracang",
+"jenis": "hospital",
+"meter_dari_start": 4763,
+"jarak_dari_tengah_jalan": 409
+},
+{
+"nama": "UPI Kampus Daerah Purwakarta",
+"jenis": "university",
+"meter_dari_start": 5196,
+"jarak_dari_tengah_jalan": 13
+},
+{
+"nama": "YOGYA Toserba",
+"jenis": "department_store",
+"meter_dari_start": 5562,
+"jarak_dari_tengah_jalan": 15
+},
+{
+"nama": "GIANT Purwakarta",
+"jenis": "supermarket",
+"meter_dari_start": 5202,
+"jarak_dari_tengah_jalan": 29
+},
+{
+"nama": "Toko Encar",
+"jenis": "supermarket",
+"meter_dari_start": 1411,
+"jarak_dari_tengah_jalan": 15
+},
+{
+"nama": "Bale Indung Rahayu",
+"jenis": "museum",
+"meter_dari_start": 5618,
+"jarak_dari_tengah_jalan": 11
+},
+{
+"nama": "Bale Panyawangan Diorama Nusantara",
+"jenis": "museum",
+"meter_dari_start": 5689,
+"jarak_dari_tengah_jalan": 82
+},
+{
+"nama": "Karisma Darusalam",
+"jenis": "school",
+"meter_dari_start": 859,
+"jarak_dari_tengah_jalan": 178
+},
+{
+"nama": "MA Al Ahliyah",
+"jenis": "school",
+"meter_dari_start": 560,
+"jarak_dari_tengah_jalan": 360
+},
+{
+"nama": "MTs Al Ahliyah",
+"jenis": "school",
+"meter_dari_start": 560,
+"jarak_dari_tengah_jalan": 352
+},
+{
+"nama": "MTs Negeri 1 Purwakarta",
+"jenis": "school",
+"meter_dari_start": 5140,
+"jarak_dari_tengah_jalan": 232
+},
+{
+"nama": "Ponpes al-Islam",
+"jenis": "school",
+"meter_dari_start": 5548,
+"jarak_dari_tengah_jalan": 198
+},
+{
+"nama": "SD Negeri Pucung 2",
+"jenis": "school",
+"meter_dari_start": 123,
+"jarak_dari_tengah_jalan": 350
+},
+{
+"nama": "SD Negeri Pucung 4",
+"jenis": "school",
+"meter_dari_start": 123,
+"jarak_dari_tengah_jalan": 259
+},
+{
+"nama": "SD Negeri Pucung 5",
+"jenis": "school",
+"meter_dari_start": 123,
+"jarak_dari_tengah_jalan": 247
+},
+{
+"nama": "SD Plus Qurrota A'yun",
+"jenis": "school",
+"meter_dari_start": 5125,
+"jarak_dari_tengah_jalan": 233
+},
+{
+"nama": "SDN Cikampek Utara I",
+"jenis": "school",
+"meter_dari_start": 105,
+"jarak_dari_tengah_jalan": 41
+},
+{
+"nama": "SDN Pucung 4",
+"jenis": "school",
+"meter_dari_start": 125,
+"jarak_dari_tengah_jalan": 259
+},
+{
+"nama": "SMA N 1 Kotabaru",
+"jenis": "school",
+"meter_dari_start": 660,
+"jarak_dari_tengah_jalan": 21
+},
+{
+"nama": "SMA Negeri 3 Purwakarta",
+"jenis": "school",
+"meter_dari_start": 5306,
+"jarak_dari_tengah_jalan": 150
+},
+{
+"nama": "SMA PGRI Kotabaru",
+"jenis": "school",
+"meter_dari_start": 719,
+"jarak_dari_tengah_jalan": 186
+},
+{
+"nama": "SMK 2 Purwakarta",
+"jenis": "school",
+"meter_dari_start": 5461,
+"jarak_dari_tengah_jalan": 45
+},
+{
+"nama": "SMK PGRI Kotabaru",
+"jenis": "school",
+"meter_dari_start": 741,
+"jarak_dari_tengah_jalan": 175
+},
+{
+"nama": "SMK Purnawarman Purwakarta",
+"jenis": "school",
+"meter_dari_start": 5462,
+"jarak_dari_tengah_jalan": 114
+},
+{
+"nama": "SMK TRI MITRA KOTABARU",
+"jenis": "school",
+"meter_dari_start": 811,
+"jarak_dari_tengah_jalan": 168
+},
+{
+"nama": "SMP N 1 Kotabaru",
+"jenis": "school",
+"meter_dari_start": 549,
+"jarak_dari_tengah_jalan": 35
+},
+{
+"nama": "SMP Negeri 3 Purwakarta",
+"jenis": "school",
+"meter_dari_start": 5466,
+"jarak_dari_tengah_jalan": 25
+},
+{
+"nama": "SMP Negeri 4 Purwakarta",
+"jenis": "school",
+"meter_dari_start": 5427,
+"jarak_dari_tengah_jalan": 76
+},
+{
+"nama": "SMP Negeri 7 Purwakarta",
+"jenis": "school",
+"meter_dari_start": 5095,
+"jarak_dari_tengah_jalan": 13
+},
+{
+"nama": "Uswatun Hasanah Purwakarta",
+"jenis": "school",
+"meter_dari_start": 5500,
+"jarak_dari_tengah_jalan": 239
+},
+{
+"nama": "Masjid Agung Purwakarta",
+"jenis": "place_of_worship",
+"meter_dari_start": 5734,
+"jarak_dari_tengah_jalan": 118
+},
+{
+"nama": "Masjid Agung Purwakarta",
+"jenis": "place_of_worship",
+"meter_dari_start": 5733,
+"jarak_dari_tengah_jalan": 119
+},
+{
+"nama": "Masjid Al Ahliyah",
+"jenis": "place_of_worship",
+"meter_dari_start": 553,
+"jarak_dari_tengah_jalan": 353
+},
+{
+"nama": "Masjid Al Hidayah",
+"jenis": "place_of_worship",
+"meter_dari_start": 123,
+"jarak_dari_tengah_jalan": 128
+},
+{
+"nama": "Masjid Cordoba Uswatun Hasanah",
+"jenis": "place_of_worship",
+"meter_dari_start": 5493,
+"jarak_dari_tengah_jalan": 239
+},
+{
+"nama": "Masjid Hayatul Hasanah",
+"jenis": "place_of_worship",
+"meter_dari_start": 5043,
+"jarak_dari_tengah_jalan": 128
+},
+{
+"nama": "Masjid Jami' Baiturrohmah",
+"jenis": "place_of_worship",
+"meter_dari_start": 5074,
+"jarak_dari_tengah_jalan": 259
+},
+{
+"nama": "Masjid Jami' al-Aziz",
+"jenis": "place_of_worship",
+"meter_dari_start": 5173,
+"jarak_dari_tengah_jalan": 94
+},
+{
+"nama": "Masjid Jami' al-Hidayah",
+"jenis": "place_of_worship",
+"meter_dari_start": 5102,
+"jarak_dari_tengah_jalan": 113
+},
+{
+"nama": "Masjid Quratulain",
+"jenis": "place_of_worship",
+"meter_dari_start": 5911,
+"jarak_dari_tengah_jalan": 413
+},
+{
+"nama": "Masjid Tajug Gede Cilodong",
+"jenis": "place_of_worship",
+"meter_dari_start": 1910,
+"jarak_dari_tengah_jalan": 58
+},
+{
+"nama": "Masjid al-Barokah",
+"jenis": "place_of_worship",
+"meter_dari_start": 5315,
+"jarak_dari_tengah_jalan": 43
+},
+{
+"nama": "Masjid al-Furqon Purwakarta",
+"jenis": "place_of_worship",
+"meter_dari_start": 5227,
+"jarak_dari_tengah_jalan": 12
+},
+{
+"nama": "Masjid al-Islah",
+"jenis": "place_of_worship",
+"meter_dari_start": 5387,
+"jarak_dari_tengah_jalan": 82
+},
+{
+"nama": "Masjid al-Kautsar",
+"jenis": "place_of_worship",
+"meter_dari_start": 5479,
+"jarak_dari_tengah_jalan": 55
+},
+{
+"nama": "Masjid al-Qohhar",
+"jenis": "place_of_worship",
+"meter_dari_start": 5531,
+"jarak_dari_tengah_jalan": 143
+},
+{
+"nama": "Musala Stasiun Purwakarta",
+"jenis": "place_of_worship",
+"meter_dari_start": 5629,
+"jarak_dari_tengah_jalan": 82
+},
+{
+"nama": "Pondok Pesantren al-Husna Cikampek",
+"jenis": "place_of_worship",
+"meter_dari_start": 314,
+"jarak_dari_tengah_jalan": 165
+},
+{
+"nama": "Purwakarta",
+"jenis": "city",
+"meter_dari_start": 5734,
+"jarak_dari_tengah_jalan": 92
+},
+{
+"nama": "Cikampek",
+"jenis": "town",
+"meter_dari_start": 129,
+"jarak_dari_tengah_jalan": 11
+},
+{
+"nama": "Bakan Maja",
+"jenis": "village",
+"meter_dari_start": 560,
+"jarak_dari_tengah_jalan": 368
+},
+{
+"nama": "Bangunsari",
+"jenis": "village",
+"meter_dari_start": 2741,
+"jarak_dari_tengah_jalan": 24
+},
+{
+"nama": "Cibening",
+"jenis": "village",
+"meter_dari_start": 3396,
+"jarak_dari_tengah_jalan": 33
+},
+{
+"nama": "Cibungur",
+"jenis": "village",
+"meter_dari_start": 2461,
+"jarak_dari_tengah_jalan": 13
+},
+{
+"nama": "Cikampek Barat",
+"jenis": "village",
+"meter_dari_start": -32,
+"jarak_dari_tengah_jalan": 301
+},
+{
+"nama": "Cikampek Kota",
+"jenis": "village",
+"meter_dari_start": 76,
+"jarak_dari_tengah_jalan": 54
+},
+{
+"nama": "Cikampek Pusakan",
+"jenis": "village",
+"meter_dari_start": -77,
+"jarak_dari_tengah_jalan": 349
+},
+{
+"nama": "Cikampek Timur",
+"jenis": "village",
+"meter_dari_start": 290,
+"jarak_dari_tengah_jalan": 102
+},
+{
+"nama": "Cikampek Utara",
+"jenis": "village",
+"meter_dari_start": -10,
+"jarak_dari_tengah_jalan": 242
+},
+{
+"nama": "Cikopak",
+"jenis": "village",
+"meter_dari_start": 4068,
+"jarak_dari_tengah_jalan": 325
+},
+{
+"nama": "Cikopomayak",
+"jenis": "village",
+"meter_dari_start": 1026,
+"jarak_dari_tengah_jalan": 37
+},
+{
+"nama": "Cinangka",
+"jenis": "village",
+"meter_dari_start": 1315,
+"jarak_dari_tengah_jalan": 383
+},
+{
+"nama": "Cipaisan",
+"jenis": "village",
+"meter_dari_start": 5816,
+"jarak_dari_tengah_jalan": 291
+},
+{
+"nama": "Ciseureuh",
+"jenis": "village",
+"meter_dari_start": 4607,
+"jarak_dari_tengah_jalan": 11
+},
+{
+"nama": "Ciwangi",
+"jenis": "village",
+"meter_dari_start": 3828,
+"jarak_dari_tengah_jalan": 38
+},
+{
+"nama": "Ciwareng",
+"jenis": "village",
+"meter_dari_start": 4903,
+"jarak_dari_tengah_jalan": 223
+},
+{
+"nama": "Mulyamekar",
+"jenis": "village",
+"meter_dari_start": 4267,
+"jarak_dari_tengah_jalan": 20
+},
+{
+"nama": "Munculjaya",
+"jenis": "village",
+"meter_dari_start": 4803,
+"jarak_dari_tengah_jalan": 281
+},
+{
+"nama": "Nageri Kidul",
+"jenis": "village",
+"meter_dari_start": 5911,
+"jarak_dari_tengah_jalan": 332
+},
+{
+"nama": "Nageri Tengah",
+"jenis": "village",
+"meter_dari_start": 5581,
+"jarak_dari_tengah_jalan": 47
+},
+{
+"nama": "Negarikaler",
+"jenis": "village",
+"meter_dari_start": 5215,
+"jarak_dari_tengah_jalan": 69
+},
+{
+"nama": "Pucing",
+"jenis": "village",
+"meter_dari_start": 123,
+"jarak_dari_tengah_jalan": 119
+},
+{
+"nama": "Purwamekar",
+"jenis": "village",
+"meter_dari_start": 5173,
+"jarak_dari_tengah_jalan": 160
+},
+{
+"nama": "Sarimulya",
+"jenis": "village",
+"meter_dari_start": 515,
+"jarak_dari_tengah_jalan": 78
+},
+{
+"nama": "Sindangkasih",
+"jenis": "village",
+"meter_dari_start": 5897,
+"jarak_dari_tengah_jalan": 243
+},
+{
+"nama": "Tegalmuncul",
+"jenis": "village",
+"meter_dari_start": 5265,
+"jarak_dari_tengah_jalan": 211
+},
+{
+"nama": "Wanakerta",
+"jenis": "village",
+"meter_dari_start": 2189,
+"jarak_dari_tengah_jalan": 383
+},
+{
+"nama": "Fly Over Cikampek",
+"jenis": "flyover",
+"meter_dari_start": 190,
+"jarak_dari_tengah_jalan": 0
+}
+]
+}
